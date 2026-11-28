@@ -2142,3 +2142,10 @@ button:focus-visible {
   color: var(--text);
   background: var(--surface);
 }
+
+/* Shared code readability */
+.combination { margin: 12px 0 18px; }
+.combination-label { display: block; font-size: .85rem; color: var(--muted); }
+.combination-values { display: flex; flex-wrap: wrap; gap: 8px; }
+.combination-values > span { display: inline-block; padding: 6px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-light); color: var(--text); font-size: clamp(1.2rem, 4vw, 1.65rem); font-weight: 700; text-transform: uppercase; }
+@media (max-width: 768px) { .locker-row { flex-direction: column; align-items: stretch; } .locker-row img { width: 100%; max-width: 100%; height: auto; max-height: none; } }
