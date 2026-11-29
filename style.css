@@ -2149,3 +2149,14 @@ button:focus-visible {
 .combination-values { display: flex; flex-wrap: wrap; gap: 8px; }
 .combination-values > span { display: inline-block; padding: 6px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-light); color: var(--text); font-size: clamp(1.2rem, 4vw, 1.65rem); font-weight: 700; text-transform: uppercase; }
 @media (max-width: 768px) { .locker-row { flex-direction: column; align-items: stretch; } .locker-row img { width: 100%; max-width: 100%; height: auto; max-height: none; } }
+
+/* Puzzle solution artwork */
+.puzzle-solution-graphic { margin: 1.25rem auto; max-width: 850px; }
+.puzzle-solution-graphic img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; }
+
+
+/* Compact greenhouse keypad; keep codes in the HTML only. */
+.keypad-graphic { max-width: 320px; margin: 12px auto 0; }
+.greenhouse-puzzle .run-box { padding: 12px 18px; }
+.greenhouse-puzzle .run-box p { margin: 8px 0; }
+.greenhouse-puzzle .run-box h4 { margin: 0 0 8px; }
