@@ -553,8 +553,8 @@ body:not(.leon-page):not(.claire-page):not(.files-page):not(.raccoon-page) > p {
 }
 
 .locker-row img {
-  width: 180px;
-  max-width: 45%;
+  width: 360px;
+  max-width: 200%;
   height: 200px;
   object-fit: contain;
   flex-shrink: 0;
@@ -2144,22 +2144,188 @@ button:focus-visible {
 }
 
 /* Shared code readability */
-.combination { margin: 12px 0 18px; }
-.combination-label { display: block; font-size: .85rem; color: var(--muted); }
-.combination-values { display: flex; flex-wrap: wrap; gap: 8px; }
-.combination-values > span { display: inline-block; padding: 6px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-light); color: var(--text); font-size: clamp(1.2rem, 4vw, 1.65rem); font-weight: 700; text-transform: uppercase; }
-@media (max-width: 768px) { .locker-row { flex-direction: column; align-items: stretch; } .locker-row img { width: 100%; max-width: 100%; height: auto; max-height: none; } }
+.combination {
+  margin: 12px 0 18px;
+}
+.combination-label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.combination-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.combination-values > span {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface-light);
+  color: var(--text);
+  font-size: clamp(1.2rem, 4vw, 1.65rem);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+@media (max-width: 768px) {
+  .locker-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .locker-row img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+  }
+}
 
 /* Puzzle solution artwork */
-.puzzle-solution-graphic { margin: 1.25rem auto; max-width: 850px; }
-.puzzle-solution-graphic img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; }
-
+.puzzle-solution-graphic {
+  margin: 1.25rem auto;
+  max-width: 850px;
+}
+.puzzle-solution-graphic img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
 
 /* Compact greenhouse keypad; keep codes in the HTML only. */
-.keypad-graphic { max-width: 320px; margin: 12px auto 0; }
-.greenhouse-puzzle .run-box { padding: 12px 18px; }
-.greenhouse-puzzle .run-box p { margin: 8px 0; }
-.greenhouse-puzzle .run-box h4 { margin: 0 0 8px; }
+.keypad-graphic {
+  max-width: 320px;
+  margin: 12px auto 0;
+}
+.greenhouse-puzzle .run-box {
+  padding: 12px 18px;
+}
+.greenhouse-puzzle .run-box p {
+  margin: 8px 0;
+}
+.greenhouse-puzzle .run-box h4 {
+  margin: 0 0 8px;
+}
 
 /* Compact guide illustrations */
-.door-panel-diagram,.upgrade-photo { display:block; width:100%; max-width:300px; height:auto; margin:12px auto; border-radius:8px; }
+.door-panel-diagram,
+.upgrade-photo {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 12px auto;
+  border-radius: 8px;
+}
+
+/* ==========================================
+   18. NEW GUIDE SCREENSHOTS AND LOCATION MAPS
+========================================== */
+
+.guide-screenshot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  align-items: start;
+  gap: 16px;
+  margin: 18px 0 8px;
+}
+
+.guide-screenshot {
+  min-width: 0;
+  margin: 18px 0;
+}
+
+.guide-screenshot-grid > .guide-screenshot {
+  margin: 0;
+}
+
+.guide-screenshot > a {
+  display: block;
+}
+
+.guide-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  margin: 0 auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #080808;
+  object-fit: contain;
+}
+
+.guide-screenshot.map-screenshot img {
+  max-height: 360px;
+}
+
+.guide-screenshot figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+  .guide-screenshot-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .guide-screenshot img,
+  .guide-screenshot.map-screenshot img {
+    max-height: none;
+  }
+}
+
+/* Keep all locker-code screenshots aligned at a consistent size. */
+.locker-row {
+  align-items: center;
+}
+.locker-row > img,
+.locker-row .guide-screenshot img {
+  width: min(100%, 280px);
+  height: 190px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Uniform code screenshot boxes on the safe and locker pages. */
+.code-image {
+  width: min(100%, 280px);
+  margin: 0;
+  flex: 0 0 auto;
+}
+
+.code-image img,
+.desk-code img {
+  display: block;
+  width: min(100%, 280px);
+  height: 190px;
+  max-height: none;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.code-image figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.desk-code img {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+#lockers .code-image {
+  width: min(100%, 360px);
+}
+
+#lockers .code-image img {
+  width: 100%;
+  height: 200px;
+}
