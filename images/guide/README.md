@@ -1,6 +1,6 @@
 # New guide screenshots
 
-These are optimised WebP copies of the 27 non-map screenshots from `re screenshots.zip`. They are used in the relevant guide sections where identified.
+These are the 25 retained, optimised WebP copies of the non-map screenshots from `re screenshots.zip`. The two unrelated Main Power Room switch screenshots were removed from this archive and are not used by the guide.
 
 | Original screenshot | File | Identified content |
 |---:|---|---|
@@ -26,8 +26,6 @@ These are optimised WebP copies of the 27 non-map screenshots from `re screensho
 | 33 | `parking-garage-key-card-reader.webp` | Parking Garage Key Card reader |
 | 35 | `w870-long-barrel-kendo-gun-shop.webp` | W-870 Long Barrel at Kendo Gun Shop |
 | 36 | `control-room-locker-code-szf.webp` | Control Room locker code, SZF |
-| 37 | `main-power-room-switches-left.webp` | Main Power Room switch panels |
-| 38 | `main-power-room-switches-right.webp` | Main Power Room switch panels |
 | 39 | `treatment-pool-room-safe.webp` | Treatment Pool Room safe |
 | 41 | `t-bar-valve-handle.webp` | T-Bar Valve Handle on the trolley beside the cable car, Cable Car Platform (Sewers Middle) |
 | 43 | `sewer-key-bottom-waterway.webp` | Sewer Key in the Bottom Waterway |
