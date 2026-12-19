@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seanmellors.github.io/resident-evil-guides/sitemap.xml
