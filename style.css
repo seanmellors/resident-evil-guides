@@ -1126,6 +1126,72 @@ body:not(.leon-page):not(.claire-page):not(.files-page):not(.raccoon-page) > p {
   font-size: 0.75rem;
 }
 
+/* Ko-fi support section */
+
+.footer-support {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  padding: 22px 20px 24px;
+  background: #191919;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.footer-support h2 {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 1.25rem;
+}
+
+.footer-support p {
+  margin: 0 auto 17px;
+  color: #aaa;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.kofi-support-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 12px 23px;
+  background: var(--red);
+  color: #fff;
+  border: 1px solid var(--red);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.kofi-support-button span {
+  font-size: 1.1rem;
+}
+
+.kofi-support-button:hover {
+  background: var(--red-dark);
+  border-color: var(--red-dark);
+  transform: translateY(-2px);
+}
+
+.kofi-support-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .footer-support {
+    padding: 20px 15px;
+  }
+
+  .kofi-support-button {
+    width: 100%;
+  }
+}
+
 /* ==========================================
 
    15. TABLET LAYOUT
