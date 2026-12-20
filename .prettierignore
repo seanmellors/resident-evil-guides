@@ -1,0 +1,7 @@
+.git/
+images/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
