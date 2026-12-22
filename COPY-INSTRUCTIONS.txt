@@ -1,0 +1,20 @@
+RESIDENT EVIL 2 WEBSITE — CLEAN COPY
+
+This ZIP contains the cleaned website project files.
+
+TO UPDATE YOUR EXISTING PROJECT FOLDER:
+1. Keep your existing re2 project folder and its hidden .git folder.
+2. Extract this ZIP to a temporary folder.
+3. Open the extracted folder, select all its contents, and copy them.
+4. Paste them into your existing re2 folder.
+5. If Windows asks, choose to replace files in the destination.
+6. Do not delete or replace the existing .git folder.
+7. Open the website locally and check it before committing or pushing.
+
+CLEANUP NOTES:
+- Removed Windows Zone.Identifier metadata sidecars and other OS metadata.
+- Removed the unused guide-interactions.js file (no page loads it).
+- Removed duplicate map image exports; the canonical copies remain.
+- Removed internal update-history notes that are not needed to run the site.
+- Kept original full-resolution map PNGs and map archive documentation for future map work.
+- Kept all files referenced by the current website.

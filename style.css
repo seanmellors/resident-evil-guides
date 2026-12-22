@@ -2520,3 +2520,80 @@ button:focus-visible {
     scroll-behavior: auto;
   }
 }
+
+
+/* Homepage support link: keep it visible near the top of the page. */
+.home-support {
+  margin: 18px auto 26px;
+  text-align: center;
+  border-color: var(--red);
+}
+
+/* Keep the greenhouse keypad visual compact rather than full-width. */
+.greenhouse-keypad-graphic {
+  max-width: 380px;
+}
+
+
+/* Floating Ko-fi support tab: available across every page. */
+.floating-kofi-support {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 13px 10px;
+  border: 1px solid var(--red);
+  border-left: 0;
+  border-radius: 0 9px 9px 0;
+  background: var(--red);
+  color: #fff;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 3px 14px rgb(0 0 0 / 28%);
+  transition: background-color 160ms ease, padding-left 160ms ease, box-shadow 160ms ease;
+}
+
+.floating-kofi-support span {
+  font-size: 1.1em;
+}
+
+.floating-kofi-support:hover {
+  padding-left: 14px;
+  background: var(--red-dark, #a90f19);
+  color: #fff;
+  box-shadow: 0 5px 18px rgb(0 0 0 / 38%);
+}
+
+.floating-kofi-support:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .floating-kofi-support {
+    top: auto;
+    bottom: 14px;
+    left: 12px;
+    transform: none;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid var(--red);
+    border-radius: 999px;
+    font-size: 0.82rem;
+    box-shadow: 0 3px 14px rgb(0 0 0 / 38%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-kofi-support {
+    transition: none;
+  }
+}
