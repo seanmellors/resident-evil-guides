@@ -2657,3 +2657,170 @@ button:focus-visible {
     text-align: left;
   }
 }
+
+/* ==========================================
+   EXPANDABLE GUIDE ENTRIES — LEON & CLAIRE
+   Native details/summary keeps the controls
+   accessible, keyboard-friendly and script-free.
+========================================== */
+
+.leon-page .guide-accordion,
+.claire-page .guide-accordion {
+  overflow: clip;
+}
+
+.leon-page details.puzzle-entry,
+.claire-page details.puzzle-entry {
+  margin-bottom: 14px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-light);
+}
+
+.leon-page details.guide-entry,
+.claire-page details.guide-entry {
+  margin: 12px 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-light);
+}
+
+.leon-page details.key-card,
+.claire-page details.key-card {
+  padding: 0;
+  background: var(--surface-light);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.leon-page .accordion-summary,
+.claire-page .accordion-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 58px;
+  padding: 16px 20px;
+  color: var(--text);
+  cursor: pointer;
+  list-style: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.leon-page .accordion-summary::-webkit-details-marker,
+.claire-page .accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.leon-page .accordion-summary::marker,
+.claire-page .accordion-summary::marker {
+  content: "";
+}
+
+.leon-page .accordion-summary h3,
+.claire-page .accordion-summary h3,
+.leon-page .accordion-summary h4,
+.claire-page .accordion-summary h4 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: var(--text);
+  text-align: left;
+}
+
+.leon-page .accordion-summary h3,
+.claire-page .accordion-summary h3 {
+  font-size: clamp(1.05rem, 2.2vw, 1.3rem);
+}
+
+.leon-page .accordion-summary h4,
+.claire-page .accordion-summary h4 {
+  font-size: 1.1rem;
+}
+
+.leon-page .accordion-summary:hover,
+.claire-page .accordion-summary:hover {
+  background: rgb(255 255 255 / 3%);
+}
+
+.leon-page .accordion-summary:focus-visible,
+.claire-page .accordion-summary:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: -3px;
+  border-radius: 9px;
+}
+
+.leon-page .accordion-chevron,
+.claire-page .accordion-chevron {
+  position: relative;
+  flex: 0 0 13px;
+  width: 13px;
+  height: 13px;
+  margin-right: 3px;
+  border-right: 2px solid var(--red);
+  border-bottom: 2px solid var(--red);
+  transform: rotate(45deg) translateY(-3px);
+  transition: transform 180ms ease;
+}
+
+.leon-page details[open] > .accordion-summary .accordion-chevron,
+.claire-page details[open] > .accordion-summary .accordion-chevron {
+  transform: rotate(225deg) translate(-2px, -1px);
+}
+
+.leon-page .accordion-content,
+.claire-page .accordion-content {
+  padding: 4px 20px 20px;
+  border-top: 1px solid var(--border);
+}
+
+.leon-page .accordion-content > :first-child,
+.claire-page .accordion-content > :first-child {
+  margin-top: 12px;
+}
+
+.leon-page .accordion-content > :last-child,
+.claire-page .accordion-content > :last-child {
+  margin-bottom: 0;
+}
+
+.leon-page .accordion-section-hint,
+.claire-page .accordion-section-hint {
+  margin: -12px 0 20px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .leon-page .accordion-summary,
+  .claire-page .accordion-summary {
+    min-height: 60px;
+    padding: 16px 14px;
+  }
+
+  .leon-page .accordion-content,
+  .claire-page .accordion-content {
+    padding: 3px 13px 16px;
+  }
+
+  .leon-page details.key-card,
+  .claire-page details.key-card {
+    margin-bottom: 12px;
+  }
+
+  .leon-page .accordion-section-hint,
+  .claire-page .accordion-section-hint {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leon-page .accordion-chevron,
+  .claire-page .accordion-chevron {
+    transition: none;
+  }
+}
