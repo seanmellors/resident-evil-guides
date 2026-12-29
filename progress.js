@@ -22,7 +22,9 @@
   controls.setAttribute('aria-label', 'Collection progress and filters');
   controls.innerHTML = `
     <div class="progress-tools-heading"><h2>${page === 'files' ? 'File checklist' : 'Mr. Raccoon checklist'}</h2>
-      <p><span data-progress-count aria-live="polite" aria-atomic="true">0</span> of ${items.length} marked ${page === 'files' ? 'collected' : 'destroyed'}</p></div>
+      <p><span data-progress-count aria-live="polite" aria-atomic="true">0</span> of ${items.length} marked ${page === 'files' ? 'collected' : 'destroyed'}</p>
+      <div class="progress-meter" role="progressbar" aria-label="${page === 'files' ? 'Files collected' : 'Mr. Raccoons destroyed'}" aria-valuemin="0" aria-valuemax="${items.length}" aria-valuenow="0"><span data-progress-meter></span></div>
+    </div>
     <label class="progress-search">Search <input type="search" data-search placeholder="${page === 'files' ? 'Search files or locations' : 'Search locations'}"></label>
     <label class="progress-filter">${page === 'files' ? 'Character or run' : 'Route'}
       <select data-filter>${page === 'files'
@@ -37,6 +39,8 @@
   const search = controls.querySelector('[data-search]');
   const filter = controls.querySelector('[data-filter]');
   const count = controls.querySelector('[data-progress-count]');
+  const meter = controls.querySelector('.progress-meter');
+  const meterFill = controls.querySelector('[data-progress-meter]');
   const persist = () => { try { localStorage.setItem(key, JSON.stringify(saved)); } catch (_) {} };
   const update = () => {
     let checked = 0;
@@ -58,6 +62,8 @@
       item.hidden = !(textMatch && filterMatch);
     });
     count.textContent = checked;
+    meter.setAttribute('aria-valuenow', String(checked));
+    meterFill.style.width = `${(checked / items.length) * 100}%`;
   };
 
   items.forEach((item, index) => {
