@@ -2981,3 +2981,12 @@ button:focus-visible {
     gap: 5px;
   }
 }
+
+/* Character-specific and shared document group headings */
+.files-page .files-category-heading {
+  margin: 34px 0 20px;
+  padding-bottom: 12px;
+  color: var(--red);
+  border-bottom: 2px solid var(--red-dark);
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+}
