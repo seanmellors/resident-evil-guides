@@ -2990,3 +2990,53 @@ button:focus-visible {
   border-bottom: 2px solid var(--red-dark);
   font-size: clamp(1.8rem, 3.5vw, 2.5rem);
 }
+
+/* Files & Documents: collapsible location and character sections */
+.files-page details.guide-section {
+  margin-bottom: 18px;
+  padding: 0 22px 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  scroll-margin-top: 25px;
+}
+
+.files-page details.guide-section > summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  list-style: none;
+  padding: 20px 0 0;
+}
+
+.files-page details.guide-section > summary::-webkit-details-marker {
+  display: none;
+}
+
+.files-page details.guide-section > summary::after {
+  content: "+";
+  margin-left: auto;
+  color: var(--red);
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.files-page details.guide-section[open] > summary::after {
+  content: "−";
+}
+
+.files-page details.guide-section > summary h2 {
+  flex: 1;
+  margin: 0;
+  padding-bottom: 12px;
+}
+
+.files-page details.guide-section:not([open]) {
+  padding-bottom: 0;
+}
+
+.files-page details.guide-section .file-grid {
+  padding-top: 4px;
+}
